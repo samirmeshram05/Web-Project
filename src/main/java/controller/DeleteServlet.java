@@ -9,6 +9,7 @@ import factory.ServiceFactory;
 
 import java.io.IOException;
 
+@SuppressWarnings("serial")
 @WebServlet("/delete")
 public class DeleteServlet extends HttpServlet {
 
